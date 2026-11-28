@@ -1,0 +1,21 @@
+# 深入解读 Jev 模型（Reading Jev）
+
+> 拆解非自回归单步决策模型（TypeSafe Jev）的架构、RLCD 概率校准原理、20 行本地复现与万次压测边界。
+
+## 内容定位
+
+本书式专题页从一线工程实践出发，系统拆解主打毫秒级分类与单步决定的 TypeSafe Jev 模型（Qwen-2.5-1B-RLCD 基座），涵盖交互式架构图解、本地最小复现代码、五种 Agent 编排模式与生产压测边界。
+
+## 核心章节
+
+- Single-step vs 自回归模型：为什么高频路由、风控、意图分类不需要生成完整思维链。
+- RLCD 概率校准原理：如何用强化对比蒸馏输出可靠置信度分数。
+- 20 行本地复现与开源对比：零复杂框架跑通本地判定并对照基座表现。
+- 万次压测与工程边界：吞吐、尾延迟、边界失效场景与工程兜底方案。
+
+## 相关入口
+
+- 专题全文与交互实验室：https://jev.kuhung.me/
+- 趣味生活微决策体验（Ask Jev）：https://askjev.kuhung.me/
+- 开源仓库：https://github.com/kuhung/understanding-jev
+- 作者主页：https://kuhung.me/
